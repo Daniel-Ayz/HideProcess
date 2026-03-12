@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HideProcess/HideProcess.vcxproj" Id="165dc5af-a6a7-4c5d-82d5-d516f047ee24" />
+</Solution>
